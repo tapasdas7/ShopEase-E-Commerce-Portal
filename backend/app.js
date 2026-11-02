@@ -5,7 +5,7 @@ const connectDB=require("./config/db");
 const Product=require("./models/Product");
 const sampleProducts=require("./data/sampleProducts");
 const app=express();
-app.use(cors({origin:"http://localhost:5173"}));
+app.use(cors());
 app.use(express.json());
 app.get("/",(req,res)=>res.send("ShopEase API is running"));
 app.use("/api/products",require("./routes/productRoutes"));
