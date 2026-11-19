@@ -10,7 +10,7 @@ function Products({ search, addToCart }) {
   const category = params.get("category");
   const urlSearch = params.get("search") || "";
   useEffect(() => {
-    fetch("http://localhost:5000/api/products")
+    fetch("http://localhost:5001/api/products")
       .then((r) => {
         if (!r.ok) throw new Error("Could not get products");
         return r.json();

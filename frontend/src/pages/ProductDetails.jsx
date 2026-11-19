@@ -7,7 +7,7 @@ function ProductDetails({ addToCart }) {
   useEffect(() => {
     setProduct(null);
     setError("");
-    fetch(`http://localhost:5000/api/products/${id}`)
+    fetch(`http://localhost:5001/api/products/${id}`)
       .then((r) => {
         if (!r.ok) throw new Error("Product not found");
         return r.json();
